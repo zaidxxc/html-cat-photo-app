@@ -1,2 +1,1 @@
-# html-cat-photo-app
-A semantic HTML5 web app featuring forms, lists, and media embedding.
+A beginner HTML project built to apply foundational concepts of HTML. Includes use of semantic tags, image embedding, hyperlinking, and list structures. The source code is available and maintained for future enhancements.
